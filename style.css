@@ -54,14 +54,10 @@ body {
 
 .brand { display: flex; align-items: center; gap: 10px; }
 .brand-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  display: block;
   width: 34px; height: 34px;
   border-radius: 10px;
-  background: var(--accent);
-  color: white;
-  font-weight: 700;
+  object-fit: cover;
 }
 .brand h1 { font-size: 20px; margin: 0; font-weight: 700; }
 
